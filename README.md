@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**bhavikasharma-codes/bhavikasharma-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Bhavika Sharma! 👋
 
-Here are some ideas to get you started:
+### B.Tech Computer Science Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Software Developer passionate about learning programming, solving problems, and building useful projects.
+
+- 🎓 Pursuing B.Tech in Computer Science Engineering
+- 💻 Currently learning Java and Data Structures & Algorithms
+- 🌐 Exploring Web Development
+- 🚀 Working on projects and improving my problem-solving skills
+- 🎯 Goal: Become a skilled Software Engineer and contribute to impactful projects
+
+### 🛠️ Tech Stack
+
+**Languages**
+- Java
+- C
+- Python
+- JavaScript
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+
+**Database**
+- MySQL
+
+**Tools**
+- VS Code
+- Git & GitHub
+- Cisco Packet Tracer
+
+### 📌 Projects
+
+- **GameForge** – A Java-based game creation and gaming project.
+
+More projects coming soon!
+
+### 📚 Currently Working On
+
+- Strengthening Java fundamentals
+- Learning Data Structures & Algorithms
+- Improving coding and problem-solving skills
+- Building practical projects
+
+---
+
+⭐ Thanks for visiting my profile!
