@@ -26,7 +26,7 @@ I'm an aspiring Software Developer passionate about learning programming, solvin
 
 **Database**
 - MySQL
-
+- 
 **Tools**
 - VS Code
 - Git & GitHub
